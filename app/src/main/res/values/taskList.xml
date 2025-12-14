@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="taskList">
+        <item>Coca-Cola</item>
+        <item>Pepsi</item>
+        <item>Sprite</item>
+        <item>Fanta</item>
+        <item>Guaraná</item>
+        <item>Água</item>
+
+        <item>Pepsi</item>
+        <item>Sprite</item>
+        <item>Fanta</item>
+        <item>Guaraná</item>
+        <item>Água</item>
+
+        <item>Pepsi</item>
+        <item>Sprite</item>
+        <item>Fanta</item>
+        <item>Guaraná</item>
+        <item>Água</item>
+    </string-array>
+
+
+    <string-array name="task_priority">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+</resources>

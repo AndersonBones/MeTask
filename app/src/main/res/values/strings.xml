@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MeTask</string>
+    <string name="taskList_subtitule">Lista de Tarefas</string>
+    <string name="btn_remove_hind">Remover</string>
+    <string name="btn_add_hint">Adicionar</string>
+    <string name="taskListNewTaskSubtitule">Adicionar Nova Tarefa</string>
+
+
+    <string name="taskTitleHint">Título da Tarefa</string>
+    <string name="taskDescriptionHint">Descrição da Tarefa</string>
+
+    <string name="spinner_title">Prioridade:</string>
+
+    <string name="btConfirmHint">Confirmar</string>
+
+</resources>

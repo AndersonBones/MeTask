@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">MeTask</string>
+    <string name="taskList_subtitule">Task List</string>
+    <string name="btn_remove_hind">Remove</string>
+    <string name="btn_add_hint">Add</string>
+    <string name="taskListNewTaskSubtitule">Add new Task</string>
+
+    <string name="taskTitleHint">Task Title</string>
+    <string name="taskDescriptionHint">Task Description</string>
+    <string name="spinner_title">Priority:</string>
+
+    <string name="btConfirmHint">Confirm</string>
+</resources>
